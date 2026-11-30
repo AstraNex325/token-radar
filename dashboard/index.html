@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar: pre-token protocols ranked by implied value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="kicker">Token launch radar &middot; sealed snapshot, one frozen day of data</p>
+    <h1>Token Radar</h1>
+    <p class="lede">Every protocol that <strong>records no token</strong>, ranked by what its launch
+      would be worth &mdash; priced off the market&rsquo;s own multiples, with a farm plan for each one.</p>
+    <nav class="tabs" aria-label="Views">
+      <a href="#/" data-nav="board">Board</a>
+      <a href="#/live" data-nav="live">Live tokens</a>
+      <a href="#/method" data-nav="method">How the value is worked out</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="view" aria-busy="true"></main>
+<footer class="wrap foot">
+  <p id="source-line"></p>
+  <p class="fine">A protocol is listed as pre-token because its DefiLlama record carries no
+    token, never as proof it has none. Implied values are this radar&rsquo;s own claim from the
+    snapshot&rsquo;s figures, not a prediction that a token is issued, or when. Nothing here
+    reaches the network: the page renders from its own data file alone.</p>
+</footer>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
